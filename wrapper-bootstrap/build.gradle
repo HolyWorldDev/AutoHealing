@@ -1,0 +1,6 @@
+tasks.named("wrapper", Wrapper) {
+    gradleVersion = "8.8"
+    distributionType = Wrapper.DistributionType.BIN
+    scriptFile = file("../gradlew")
+    jarFile = file("../gradle/wrapper/gradle-wrapper.jar")
+}

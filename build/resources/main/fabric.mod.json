@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "autoicel",
+  "version": "1.0.2+1.21.4",
+  "name": "AutoIcel",
+  "description": "Автоматически бросает взрывные зелья исцеления в ближайших игроков, когда они пьют зелье исцеления.",
+  "authors": [
+    "Shawyrma"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.shawyrma.autoicel.AutoIcelMod"
+    ],
+    "modmenu": [
+      "com.shawyrma.autoicel.AutoIcelModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": ">=13.0.4"
+  }
+}
